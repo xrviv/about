@@ -41,16 +41,16 @@ wallets, desktop wallets, and other Bitcoin-related custody tools.
 
 ## Reproducibility Verifications
 
-As of November 27, 2026, my local WalletScrutiny archive contains `782`
+As of December 16, 2026, my local WalletScrutiny archive contains `843`
 reproducibility verification and endorsement report files for Bitcoin apps and
 devices.
 
 ```text
-Desktop        402
-Android        239
-Hardware       137
+Desktop        433
+Android        255
+Hardware       151
 Endorsements     4
-Total          782
+Total          843
 ```
 
 These are hands-on verification records: build runs, artifact comparisons,
